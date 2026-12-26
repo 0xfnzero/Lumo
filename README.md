@@ -18,6 +18,12 @@
 
 ## Desktop downloads
 
+[**Lumo · v2.5.28-beta.1 · Mac Apple Silicon · 545 MB**](https://github.com/0xfnzero/Lumo/releases/download/v2.5.28-beta.1/Lumo-v2.5.28-beta.1-mac-arm64.zip)
+
+Preview build, ad-hoc signed and not notarized by Apple. macOS may block installation.
+
+SHA-256 · `9a3d256587653d19f184ae51fc66085bd4837973c46b0d7042a9e84782966239`
+
 Check the [download section](https://main.lumoai.work/en#download) for available builds and platform support. Only use the named installer assets in an official release. GitHub’s automatic ZIP and TAR archives contain documentation only.
 
 Open the app and authorize it in the system browser at [Lumo Account](https://auth.lumoai.work/account?ui_locales=en) with a verified email. Set up your provider in the desktop app for AI features. Your provider may charge for usage. Never share API keys in public issues.
@@ -29,6 +35,10 @@ Open the app and authorize it in the system browser at [Lumo Account](https://au
 - **任务自动化** — 连接需要的工具，跟进任务进度并检查结果。
 
 ## 下载与登录
+
+[**Lumo · v2.5.28-beta.1 · Mac Apple Silicon · 545 MB**](https://github.com/0xfnzero/Lumo/releases/download/v2.5.28-beta.1/Lumo-v2.5.28-beta.1-mac-arm64.zip)
+
+下载后解压并拖入「应用程序」。测试包采用临时签名，未经 Apple 公证，macOS 可能阻止打开。
 
 请在[桌面下载区](https://main.lumoai.work/zh#download)查看可用版本与系统要求。安装时请选择发布页中明确标注平台的安装包。GitHub 自动生成的 ZIP 和 TAR 归档只包含说明文档。
 
